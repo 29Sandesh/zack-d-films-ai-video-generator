@@ -234,3 +234,6 @@ For the creative rules behind the pipeline, see [`references/prompt-guide.md`](r
 ⭐ **Star the repo if it helps you make better shorts.**
 
 </div>
+
+## Credits
+Adapted and converted for **Google Antigravity** from the original repository: [https://github.com/Anil-matcha/zack-d-films-ai-video-generator](https://github.com/Anil-matcha/zack-d-films-ai-video-generator).

@@ -162,7 +162,7 @@ The agent should stop for approval after the beat map and again when visual dire
 ### 4. Run the stages manually
 
 ```bash
-# Discover or validate a topic
+# Zack D. Films Style AI Video Generator — Antigravity Free Skill
 python3 scripts/trend_research.py "mosquitoes"
 
 # Create and review the script breakdown

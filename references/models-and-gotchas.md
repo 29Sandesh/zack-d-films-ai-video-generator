@@ -1,4 +1,4 @@
-# ⚡ MuAPI Integration & FFmpeg FX Recipes
+﻿# ⚡ MuAPI Integration & FFmpeg FX Recipes
 
 This document covers technical implementation details, model endpoints, FFmpeg filter recipes, and troubleshooting gotchas for **Zack D Director**.
 
@@ -61,7 +61,7 @@ ffmpeg -i narration.wav -i bgm.mp3 -filter_complex "[1:a]volume=0.15[bgm];[0:a][
 
 ## 3. Quick Troubleshooting & Gotchas
 
-1. **Claude / Agent can't generate images or audio**:
+1. **Antigravity / Agent can't generate images or audio**:
    - *Cause*: `MUAPI_API_KEY` is not exported or the MuAPI endpoint is unavailable.
    - *Fix*: Confirm the key is present with `export MUAPI_API_KEY="sk_..."` and retry the request.
 

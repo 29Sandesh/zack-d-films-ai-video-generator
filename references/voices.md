@@ -1,4 +1,4 @@
-# 🎙️ Voice Cloning & Narration Setup
+﻿# 🎙️ Voice Cloning & Narration Setup
 
 A signature element of Zack D Films shorts is the fast, energetic, clear narration.
 

@@ -1,10 +1,10 @@
-<p align="right"><a href="README.md">English</a> · <b>简体中文</b></p>
+﻿<p align="right"><a href="README.md">English</a> · <b>简体中文</b></p>
 
 # 🎬 Zack D Director
 
 **输入一个问题或主题，全自动生成 Zack D Films 风格 3D 动画短视频 — 好奇心脚本、3D 角色三视图一致性系统、3D 关键帧渲染、Veo 3.1 视频动作生成、克隆人声旁白、关键拍放大与镜头震动特效、字幕全自动合成。**
 
-基于 **MuAPI Platform** (`api.muapi.ai`) + 本地 `ffmpeg` 打造的 **Agent Skill**，可供任何 Coding Agent（Claude Code、Codex、Antigravity、Cursor 等）使用。
+基于 **MuAPI Platform** (`api.muapi.ai`) + 本地 `ffmpeg` 打造的 **Agent Skill**，可供任何 Coding Agent（Google Antigravity、Codex、Antigravity、Cursor 等）使用。
 
 ---
 

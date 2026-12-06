@@ -1,10 +1,10 @@
-# Zack D Director — Agent Skill Guidelines
+﻿# Zack D Director — Agent Skill Guidelines
 
 This directory contains an **agent skill** for generating 3D Zack D Films-style educational shorts automatically.
 
 ## Entry Point
 
-If you are an AI Coding Agent (Claude Code, Codex, Cursor, etc.), read **[`SKILL.md`](SKILL.md)** to execute the end-to-end video production workflow.
+If you are an AI Coding Agent (Google Antigravity, Codex, Cursor, etc.), read **[`SKILL.md`](SKILL.md)** to execute the end-to-end video production workflow.
 
 ## Skill Overview
 

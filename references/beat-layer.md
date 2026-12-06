@@ -1,4 +1,4 @@
-# 📖 The Curiosity-Loop Script Structure & Pacing
+﻿# 📖 The Curiosity-Loop Script Structure & Pacing
 
 Zack D Films videos achieve industry-leading retention rates because of a specific scriptwriting formula known as the **Curiosity Loop**.
 

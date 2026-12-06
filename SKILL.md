@@ -1,4 +1,4 @@
----
+﻿---
 name: zackd-director
 description: >
   Turn ONE curiosity-driven topic or question into a finished Zack D Films-style 3D animated short video, end to end
@@ -48,7 +48,7 @@ Each project lives under `out/<project>/` and is governed by `beats.json`.
 ```
 topic / trend
   │
-  ├─ 1. trend & curiosity hook  Claude researches / formulates curiosity questions
+  ├─ 1. trend & curiosity hook  Antigravity researches / formulates curiosity questions
   ├─ 2. script breakdown         Generate beats.json with scene details & asset requirements ◀── GATE 1: User approves script
   ├─ 3. character sheets         Generate orthographic turnaround reference sheets
   ├─ 4. 3D keyframes             Render keyframe images anchored to character sheets

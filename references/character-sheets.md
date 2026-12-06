@@ -1,4 +1,4 @@
-# 🧍 Character & Asset Consistency Sheets System
+﻿# 🧍 Character & Asset Consistency Sheets System
 
 Maintaining exact visual identity across multiple 3D generated scenes is the single biggest technical challenge in AI video generation.
 

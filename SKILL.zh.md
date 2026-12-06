@@ -1,4 +1,4 @@
----
+﻿---
 name: zackd-director
 description: >
   将任意好奇心主题或问题一键生成 Zack D Films 风格的 3D 动画短视频。包含好奇心循环脚本、3D 角色/器官一致性三视图、

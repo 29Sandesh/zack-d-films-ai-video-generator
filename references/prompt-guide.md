@@ -1,4 +1,4 @@
-# 🎨 Zack D Films 3D Visual Style & Prompt Engineering Guide
+﻿# 🎨 Zack D Films 3D Visual Style & Prompt Engineering Guide
 
 This guide defines the precise 3D rendering art direction, visual prompt structures, materials, lighting, and camera styles required to replicate the iconic **Zack D Films** look.
 

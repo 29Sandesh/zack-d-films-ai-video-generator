@@ -24,19 +24,15 @@ It runs through the **MuAPI platform** (`api.muapi.ai`) with local **Python** an
 
 > **Ask your agent:** “Make me a Zack D Films-style short explaining what happens when you swallow gum.”
 
-## 🎬 Full demo
+## 🎬 Full 60-Second Demo ("What Happens When You Swallow Gum?")
 
-The complete five-shot render is assembled with impact zooms and short fade, wipe, slide, and circle-open transitions:
-
-The included demo is encoded below 10 MB so it can also be uploaded as a GitHub video attachment.
+Watch the full **60-second vertical 3D explainer** combining stylized 3D anatomical shots, Blender cutaway sequences, synced narration, captions, and sound effects:
 
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/1e9933e3-4baa-4b5f-ab85-4ed3ac8a9849" controls muted loop playsinline width="360">
-    <a href="https://github.com/user-attachments/assets/1e9933e3-4baa-4b5f-ab85-4ed3ac8a9849">▶ Watch or download the full demo video</a>
-  </video>
+  <a href="docs/demo/zackd-swallow-gum-60s.mp4"><img src="docs/demo/zackd-swallow-gum-preview.gif" alt="Preview of the 60s Zack D. Films-style Swallow Gum explainer (click to watch with sound)" width="320"></a>
 </p>
 
-<p align="center"><a href="https://github.com/user-attachments/assets/1e9933e3-4baa-4b5f-ab85-4ed3ac8a9849">▶ Open the full demo video</a></p>
+**[▶ Watch the full 60s Demo Video with sound (zackd-swallow-gum-60s.mp4)](docs/demo/zackd-swallow-gum-60s.mp4)**
 
 ## 🎥 Showcase — all beat videos
 
